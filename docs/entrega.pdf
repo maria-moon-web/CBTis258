@@ -1,0 +1,33 @@
+%PDF-1.4
+%âãÏÓ
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3971 >>
+stream
+BT /F1 12 Tf 40 760 Td BT /F1 12 Tf 40 750 Td (Proyecto Integrador - CBTIS 258) Tj T* (Proyecto Integrador ? CBTIS 258 ================================) Tj T* () Tj T* (1. Objetivo del proyecto ------------------------ El propósito de este proyecto es diseñar) Tj T* (y desarrollar una página web institucional responsiva para un CBTIS, aplicando buenas) Tj T* (prácticas de HTML5, CSS3 y diseño accesible. El sitio simula una página oficial con) Tj T* (contenido institucional, oferta educativa, servicios escolares, vinculación y un) Tj T* (formulario de contacto funcional.) Tj T* () Tj T* (2. Mapa del sitio ----------------- - `index_completo.html` \(Inicio\)   - Banner) Tj T* (institucional   - Avisos importantes   - Noticias recientes   - Enlaces de acceso rápido -) Tj T* (Secciones internas \(ancladas o páginas separadas según entrega\)   - Nosotros \(Reseña) Tj T* (histórica, Misión, Visión, Valores, Organigrama\)   - Oferta educativa \(mínimo 3) Tj T* (especialidades; descripción, perfiles, campo laboral\)   - Servicios escolares) Tj T* (\(Inscripción, Reinscripción, Becas, Constancias, Certificados\)   - Alumnos \(Avisos,) Tj T* (Calendario, Reglamentos\)   - Vinculación \(Convenios, Prácticas, Bolsa de trabajo\)   -) Tj T* (Noticias \(3 publicaciones simuladas\)   - Contacto \(Formulario funcional, datos de) Tj T* (contacto, horarios, ubicación\) - Recursos   - `css/style.css`   - `img/` \(imágenes) Tj T* (optimizadas recomendadas\)   - `docs/privacy.md` \(aviso de privacidad simulado\)   -) Tj T* (`sitemap.xml`, `robots.txt`) Tj T* () Tj T* (3. Justificación del diseño --------------------------- - Diseño institucional: la paleta) Tj T* (prioriza el color institucional \(rojo\) combinado con neutros para mantener formalidad. -) Tj T* (Tipografía: se usa una fuente sans-serif legible y jerarquía tipográfica clara \(tamaños y) Tj T* (peso\). - Accesibilidad: etiquetas `alt` en imágenes, `label` en inputs, enfoque visible en) Tj T* (campos de formulario y recomendaciones para contraste WCAG. - Responsividad: media queries) Tj T* (para móvil, tablet y desktop; layout de tarjetas adaptable \(grid auto-fit/minmax\). -) Tj T* (Performance: imágenes con `loading="lazy"`, recomendación de optimizar a WebP/AVIF y) Tj T* (redimensionar según destino. - Formulario: se incluyó una integración demostrativa con) Tj T* (Formspree \(requiere `FORM_ID`\) y aviso de privacidad.) Tj T* () Tj T* (4. Integrantes -------------- - Integrante 1: Nombre Apellido ? Coordinador / Organización) Tj T* (- Integrante 2: Nombre Apellido ? Diseñador UI - Integrante 3: Nombre Apellido ?) Tj T* (Desarrollador HTML - Integrante 4: Nombre Apellido ? Desarrollador CSS - Integrante 5:) Tj T* (Nombre Apellido ? Contenido y pruebas) Tj T* () Tj T* (\(Actualizar con nombres reales antes de la entrega.\)) Tj T* () Tj T* (5. Evidencia y capturas ----------------------- - Incluir capturas de pantalla en) Tj T* (dispositivos móvil/tablet/desktop mostrando la página inicial y el formulario. - Adjuntar) Tj T* (archivos descargables \(reglamentos, PDFs\) si se incorporan.) Tj T* () Tj T* (6. Instrucciones para generar el PDF \(local\) --------------------------------------------) Tj T* (Opciones recomendadas \(elige la que tengas instalada\):) Tj T* () Tj T* (A\) Usando `pandoc` \(recomendado\):) Tj T* () Tj T* (1. Instalar `pandoc` desde https://pandoc.org/installing.html 2. Abrir PowerShell en la) Tj T* (carpeta del proyecto y ejecutar:) Tj T* () Tj T* (```powershell cd C:\Users\KB\Desktop\CBTIS_WEB2\docs pandoc entrega.md -o entrega.pdf) Tj T* (--pdf-engine=xelatex ```) Tj T* () Tj T* (B\) Usando `wkhtmltopdf`:) Tj T* () Tj T* (1. Instalar `wkhtmltopdf` desde https://wkhtmltopdf.org/downloads.html 2. Ejecutar:) Tj T* () Tj T* (```powershell cd C:\Users\KB\Desktop\CBTIS_WEB2\docs wkhtmltopdf entrega.md entrega.pdf) Tj T* (```) Tj T* () Tj T* (C\) Alternativa \(Windows\): abrir `entrega.md` en un editor \(VS Code\) y usar la opción) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000004270 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+4340
+%%EOF

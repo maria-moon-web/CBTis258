@@ -1,0 +1,14 @@
+<?php
+// Copy this file to `config.php` and fill the values. Do NOT commit credentials.
+
+// SMTP settings (for PHPMailer)
+$GLOBALS['SMTP_HOST'] = 'smtp.example.com';
+$GLOBALS['SMTP_USER'] = 'user@example.com';
+$GLOBALS['SMTP_PASS'] = 'your_smtp_password';
+$GLOBALS['SMTP_PORT'] = 587; // 465 for ssl, 587 for tls
+$GLOBALS['SMTP_SECURE'] = 'tls'; // 'ssl' or 'tls'
+
+// Mail addresses
+$GLOBALS['MAIL_FROM'] = 'no-reply@example.com';
+$GLOBALS['MAIL_FROM_NAME'] = 'CBTis 258';
+$GLOBALS['MAIL_TO'] = 'cbtis258.dir@dgeti.sems.gob.mx';
